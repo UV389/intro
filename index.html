@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Introduction to Web Programming">
+    <title>Intro to Web Programming</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Web Programming Intro</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#examples">Examples</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome to Web Programming</h2>
+                <p>Learn the fundamentals of building websites with HTML, CSS, and JavaScript</p>
+                <button id="get-started-btn" class="cta-button">Get Started</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About This Project</h2>
+                <div class="about-grid">
+                    <div class="about-item">
+                        <h3>HTML</h3>
+                        <p>Structure and content of web pages using semantic markup</p>
+                    </div>
+                    <div class="about-item">
+                        <h3>CSS</h3>
+                        <p>Styling and layout to make websites visually appealing</p>
+                    </div>
+                    <div class="about-item">
+                        <h3>JavaScript</h3>
+                        <p>Interactive functionality and dynamic behavior</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="examples" class="examples">
+            <div class="container">
+                <h2>Interactive Examples</h2>
+                <div class="example-box">
+                    <h3>Click Counter</h3>
+                    <p>Current count: <span id="counter">0</span></p>
+                    <button id="increment-btn">Click Me!</button>
+                    <button id="reset-btn">Reset</button>
+                </div>
+                
+                <div class="example-box">
+                    <h3>Text Color Changer</h3>
+                    <p id="color-text">This text will change colors!</p>
+                    <button id="color-btn">Change Color</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>This is a demo website showcasing basic web programming concepts.</p>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+                <div id="form-message" class="hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Web Programming Intro. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
